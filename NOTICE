@@ -1,0 +1,13 @@
+Boot Animation
+Copyright 2026 Rohan Vimal, Triple Point
+
+Made by Triple Point, https://triplepoint.one
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, version 3. The full text is in the LICENSE file.
+
+The six animations are drawn by tools/make_animations.py while the app is built,
+and are under the same licence.
+
+The names and logos of Triple Point are not covered by this licence.
