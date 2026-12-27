@@ -1,5 +1,7 @@
 # Install Boot Animation
 
+Slowly, one step after the other. Everything here can be undone, and further down it says how.
+
 ## Before you start
 
 | You need | Why | Where |
@@ -13,7 +15,7 @@
 1. On the console, open Android's Settings, then About, and tap "Build number" seven times. Android says that you are a developer now. Congratulations.
 2. Go to Settings, System, Developer options and switch on USB debugging.
 3. On the computer, download `Boot-Animation-1.1.0.apk` and `install.sh` from the [latest release](https://github.com/triplepoint-one/hammer-boot-animation/releases/latest) into the same folder.
-4. Plug in the cable. In a terminal, in that folder, run:
+4. Plug in the cable. Open a terminal in that folder. On a Mac, that's the app called Terminal: type `cd` and a space, drag the folder into its window and press Return. Then run:
 
 ```bash
 bash install.sh
@@ -24,7 +26,7 @@ bash install.sh
 
 In NX Redux Mobile the app is in Tools, All Apps. Press Menu on it and then Add to Tools, and it stays in the list.
 
-The installer makes one folder that the app may write to, installs the app and restarts nothing. It has a few extras:
+The installer makes one folder for the animations, installs the app and restarts nothing. If you like typing, it can do a bit more:
 
 | Run this | And it does this |
 |---|---|
@@ -36,7 +38,7 @@ The installer makes one folder that the app may write to, installs the app and r
 
 ## Check that it works
 
-The row you chose has a tick, and the line under the preview says "Plays at the next start". Restart the console. The TrimUI logo comes first, and then yours.
+The row you chose has a tick, and the line under the preview says "Plays at the next start". Restart the console. The TrimUI logo comes first, and then it's your turn.
 
 ## Update
 
@@ -48,7 +50,7 @@ Run the installer with the new file. Your animations and your choice stay.
 bash install.sh remove
 ```
 
-It sets the console back to TrimUI's animation, deletes the folder with the animations and removes the app. Nothing else is left.
+It sets the console back to TrimUI's animation, deletes the folder with the animations and removes the app. Nothing else is left. No hard feelings.
 
 No script at hand? These three lines do the same:
 

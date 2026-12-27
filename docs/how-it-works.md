@@ -54,6 +54,16 @@ zip -0 -r my-animation.zip desc.txt part0 part1
 
 The whole format is described in [Android's source](https://android.googlesource.com/platform/frameworks/base/+/master/cmds/bootanimation/FORMAT.md).
 
+## The numbers
+
+| What | Value | How it was measured |
+|---|---|---|
+| Size of the app | 3.0 MB | The release file. Nearly all of it is the six animations |
+| How long a boot animation shows | About 5 s | The log of one restart of a Hammer Pro U, 27 December 2026 |
+| Drawing one picture of the preview | 5 ms | Middle value of Android's frame statistics on the Hammer Pro U, version 1.0.0 |
+| Permissions | 1 | It may run once after a start, for Random. It can't go online |
+| Code | About 800 lines of Java, no libraries | Counted. The installer and the script that draws come on top |
+
 ## Tests
 
 There are none that run by themselves. Every screen was opened and looked at, and what was tried on what is in [limits](limits.md).

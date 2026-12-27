@@ -4,7 +4,7 @@ Newest first. Versions follow [semantic versioning](https://semver.org).
 
 ## 1.1.0, 27 December 2026
 
-The first public version. Its test version, 1.1.0-beta.1, played at a real start of a Hammer Pro U.
+The first one for everybody. Its test version, 1.1.0-beta.1, played at a real start of my Hammer Pro U.
 
 | Kind | Change |
 |---|---|

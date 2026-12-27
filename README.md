@@ -5,103 +5,98 @@
   </picture>
 </p>
 
-I start my handheld several times a day, and every time it showed me somebody else's waves. NX Redux had spoiled me with a whole shelf of boot logos on the other console, so the Hammer needed a shelf too.
+Every time I switched on my Hammer Pro U, I got waves. The same waves. Meanwhile my other handheld runs NX Redux, which comes with a whole shelf of boot logos to pick from. You can't give one kid a toy and leave the other one staring at the sea. So here's a shelf for the Hammer.
 
 | Version | Runs on | Needs | Licence | State |
 |---|---|---|---|---|
-| 1.1.0, 27 December 2026 | TrimUI Brick Hammer Pro U (TG4070), Android 15 | A computer with `adb` and a USB cable, once | [GPL-3.0](LICENSE) | Tested on one Hammer Pro U. Five of the six animations are Not tested yet at a real start, and some parts are Bench only: [the table](docs/limits.md#tested-where) |
+| 1.1.0, 27 December 2026 | TrimUI Brick Hammer Pro U | A Mac or Linux computer and a USB cable, once | [GPL-3.0](LICENSE) | Tested on my Hammer. Five of the six animations are Not tested yet at a real start. [What I tried](docs/limits.md#tested-where) |
 
 <p align="center">
   <img src="docs/media/01-six-animations.gif" alt="Six small screens. A rocket lands, a sun rises over a grid, stars race past, a cartridge drops in, a line draws a controller and a terminal types" width="800">
 </p>
-<p align="center"><em>Six ways to wake up, all of them quiet.</em></p>
+<p align="center"><em>Six ways to wake up. All of them quiet, so nobody next to you has to wake up too.</em></p>
 
 ## What it does
 
-**Pick an animation** from a list, with its preview playing next to it. The console plays it from the next start on. No root, and no system file is touched.
+**Pick one, and that's your wake-up from now on.** Scroll down the list, watch the little preview, press A. Next time you switch the console on, there it is.
 
 ![The app's list on the left, with Landing chosen, and its preview playing on the right](docs/media/02-the-list.png)
 
-**Six animations** come with it, drawn for this screen: Landing, Sunrise, Warp, Cartridge, Pulse and Terminal.
+**Six come with it.** A rocket lands, the sun comes up, stars race past, a cartridge drops in, a heartbeat draws a controller, and a terminal takes itself very seriously.
 
-**Add your own.** A picture, a GIF, or a boot animation made for some phone. The app makes it fit the screen, right on the console.
+**Or bring something of yours.** A photo of the dog, a GIF, the boot animation of a phone you used to love. Hand it over and the app makes it fit the screen.
 
-**Random** picks a different one after every start, and never the same one twice in a row.
+**Can't decide? There's Random.** You get a different one after every start, and never the same one twice in a row.
 
-**TrimUI Original** brings the waves back, in case you miss them.
+**Miss the waves?** They're at the bottom of the list. No hard feelings.
 
 | | |
 |---|---|
 | ![A small pixel cat in the preview, and the hints Back, Delete, Full screen and Use](docs/media/03-add-your-own.png) | ![The Random row, with a line that says it's on](docs/media/04-random.png) |
-| A GIF of a cat, added on the console | Random, for people who can't decide |
+| Somebody's cat, now with a job. | For people who stand in front of the fridge for too long. |
 
-Everything it can do, one by one: [features](docs/features.md).
+The whole tour, row by row: [features](docs/features.md).
 
 ## Get it running
 
-You need a Mac or Linux computer with Android's platform tools, and a USB-C cable that carries data.
+You need a computer for this part, and only once. A Mac or a Linux one, a USB cable that carries data, and [Android's platform tools](https://developer.android.com/tools/releases/platform-tools), the little kit that lets the two talk to each other.
 
-1. Switch on USB debugging on the console. The [install page](docs/install.md) says where that hides.
-2. Download the APK and `install.sh` from the [latest release](https://github.com/triplepoint-one/hammer-boot-animation/releases/latest) into the same folder.
+1. Switch on USB debugging on the console. It's well hidden, and the [install page](docs/install.md) knows where.
+2. Download the app and `install.sh` from the [latest release](https://github.com/triplepoint-one/hammer-boot-animation/releases/latest). Put both in one folder.
 3. Plug in the cable and run `bash install.sh` in that folder.
-4. Open Boot Animation on the console, choose one and press A. A tick appears next to it.
+4. Open Boot Animation on the console, stand on the one you like and press A. A tick appears.
 
-You'll see it at the next start. The long version, with updates and how to undo everything: [install](docs/install.md).
+Now switch it off and on again, for once with something to look forward to.
+
+Never opened a terminal in your life? The [long version](docs/install.md) goes slower, and it also says how to get rid of everything again.
 
 ## Try these first
 
 | Do this | What you get |
 |---|---|
-| Stand on Landing and press X | The rocket lands on the whole screen |
-| Press A, then restart the console | It lands again, this time for real |
-| Add your own, then a GIF of 160 x 144 | Big square dots, in whole steps, with no blur |
-| Random, A | A small surprise a day |
+| Stand on Landing and press X | The rocket gets the whole screen |
+| Press A, then restart the console | It lands again, and this time it counts |
+| Add a tiny old GIF of yours | Big square pixels, sharp ones. It doesn't turn into soup |
+| Choose Random | A small surprise a day |
 
 ## The numbers
 
-| What | Value | How it was measured |
-|---|---|---|
-| Size of the app | 3.0 MB | The release file. Nearly all of it is the six animations |
-| How long a boot animation shows | About 5 s | The log of one restart of a Hammer Pro U, 27 December 2026 |
-| Drawing one picture of the preview | 5 ms | Middle value of Android's frame statistics on the Hammer Pro U, version 1.0.0 |
-| Permissions | 1 | It may run once after a start, for Random. It can't go online |
+It's a 3 MB download, and nearly all of that is rocket, sun and stars. You get to see about five seconds of it, and then the console is too awake to care. If you like your numbers with a lab coat on, [they're over here](docs/how-it-works.md#the-numbers).
 
 ## What it can't do
 
-The TrimUI logo at the very beginning stays. It sits in the bootloader, and a mistake there can turn a console into a paperweight. No, thank you.
+**The TrimUI logo at the very beginning stays.** It lives in a part of the console where one wrong move gets you a paperweight. I like mine better as a handheld.
 
-For two or three seconds between the animation and your home screen, Android shows its wallpaper. That's Android waiting for its storage. A black wallpaper hides it well.
+**You'll see your wallpaper for two or three seconds** between the animation and your games. That's Android looking for its slippers. A black wallpaper hides it nicely.
 
-It works because this firmware lets ordinary apps change the setting. An update from TrimUI could end that. Then the app says so, and the console plays TrimUI's waves again.
+**No sound,** and switching off still looks the way TrimUI made it.
 
-It doesn't do sound, and it leaves the shutdown animation alone.
+**TrimUI could lock the door I came in through.** It's their firmware, and an update may end the fun. Then the app tells you so, and you get your waves back.
 
-The full table of what was tested where: [limits](docs/limits.md).
+What I tried on the real thing, and what I didn't: [the honest list](docs/limits.md).
 
 ## What it changes on your console
 
-One system setting, `persist.sys.customanim.boot`, and one folder, `/data/local/tmp/nx-boot`. The firmware's boot animation player reads the setting by itself, that hook is TrimUI's work. One line undoes all of it: `bash install.sh remove`.
-
-What the app sees and what stays where: [privacy](docs/privacy.md).
+One setting and one folder. Nothing of TrimUI's gets replaced, it needs no root, and `bash install.sh remove` puts it all back. The app can't go online even if it wanted to. The setting and the folder have names, and they're in [how it works](docs/how-it-works.md). What the app gets to see is in [privacy](docs/privacy.md), which is a short read.
 
 ## How it's made
 
-About 800 lines of plain Java without a single library, and a shell script. The animations are drawn by a Python script on a grid of 256 x 192 squares. The drawing is in [how it works](docs/how-it-works.md).
+It's a small app and a script that draws rockets out of squares. If you're the kind of person who opens the bonnet, [how it works](docs/how-it-works.md) is for you.
 
 Made by Rohan Vimal at [Triple Point](https://triplepoint.one). The code was developed with Claude, who has watched these six animations more often than anybody should.
 
 ## Thanks
 
-These people did the parts that made this easy. If something breaks, it isn't their fault.
+I put up a shelf. These people built the house.
 
 | Who | What for |
 |---|---|
-| Mohammad Syuhada ([@mohammadsyuhada](https://github.com/mohammadsyuhada)) and everybody behind [NX Redux](https://github.com/nx-redux) | The idea of a shelf of boot logos, and the look of the list |
-| The [Android Open Source Project](https://source.android.com) | The boot animation format, and a good description of it |
-| TrimUI | A boot animation player that asks a setting what to play |
+| Mohammad Syuhada ([@mohammadsyuhada](https://github.com/mohammadsyuhada)) and everybody behind [NX Redux](https://github.com/nx-redux) | The idea of a shelf full of boot logos, and the look of the list |
+| The [Android Open Source Project](https://source.android.com) | The way boot animations work, and for writing it down |
+| TrimUI | A console that asks what it should play |
 | Alfredo Marco Pradil ([@marcologous](https://github.com/marcologous)) | [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk), the lettering in the banner |
 
-Versions and licences: [third-party notices](THIRD_PARTY_NOTICES.md).
+If something breaks, it isn't their fault. Versions and licences: [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Small print
 

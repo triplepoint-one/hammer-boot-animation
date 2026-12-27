@@ -1,6 +1,6 @@
 # What Boot Animation can do
 
-One list, from top to bottom. The buttons are the ones printed on the console.
+It's one list, and this is what's in it, from top to bottom. When a line says "on a computer", an emulator on my Mac stood in for the console. The buttons are the ones printed on yours. The full story of what was tried where is on [the honest list](limits.md#tested-where).
 
 | Button | What it does |
 |---|---|
@@ -19,7 +19,7 @@ A tick marks what plays at the next start. The app reads it from the console's s
 
 ![The list with Landing chosen](media/02-the-list.png)
 
-State: Tested on a Hammer Pro U, version 1.0.0, 27 December 2026
+Tested on my Hammer.
 
 ## The six animations
 
@@ -34,7 +34,7 @@ State: Tested on a Hammer Pro U, version 1.0.0, 27 December 2026
 
 ![All six, side by side](media/01-six-animations.gif)
 
-State: Landing Tested at a real start of a Hammer Pro U, version 1.1.0-beta.1, 27 December 2026. The other five Bench only, in an Android 15 emulator
+Landing is Tested at a real start of my Hammer. The other five are Bench only: they've played in the preview and on a computer.
 
 ## Add your own
 
@@ -52,7 +52,7 @@ Everything is made as large as it fits on 1024 x 768, on black. Small pixel pict
 
 To get rid of it, stand on it and press Y twice. If it was the one in use, the console goes back to TrimUI's animation.
 
-State: Tested on a Hammer Pro U, where an added animation played at a real start, version 1.1.0-beta.1, 27 December 2026. Making other sizes fit and deleting Bench only, in an Android 15 emulator
+Tested on my Hammer, where an added animation played at a real start. Making other sizes fit and deleting are Bench only, on a computer.
 
 ## Random
 
@@ -60,10 +60,10 @@ With Random on, the app wakes up for a moment after every start and picks the an
 
 ![The Random row](media/04-random.png)
 
-State: Tested on a Hammer Pro U, version 1.0.0, 27 December 2026
+Tested on my Hammer.
 
 ## TrimUI Original
 
-The last row gives the console its waves back. The app stays, and so do the animations.
+The last row gives the console its waves back. The app stays, and so do the animations, in case you change your mind again.
 
-State: Bench only, in an Android 15 emulator, version 1.1.0-beta.1, 27 December 2026
+Bench only, on a computer.
